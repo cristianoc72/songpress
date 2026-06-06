@@ -1,7 +1,7 @@
 #Project info
 site_name: Songpress - Il Canzonatore
 site_description: "Songpress is a free, easy to use song typeset program for Linux and Windows, that generates high-quality songbooks."
-site_url: https://www.songpress.it
+site_url: https://cristianoc72.github.io/songpress/
 
 #Repository
 repo_name: "lallulli/songpress"
